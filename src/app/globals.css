@@ -2,20 +2,143 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ===== THEME COLORS ===== */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Light mode (default) */
+  --background: #f8fafc;
+  --background-secondary: #e2e8f0;
+  --foreground: #0f172a;
+  --foreground-secondary: #475569;
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --navbar-bg: rgba(255, 255, 255, 0.8);
+  --navbar-border: rgba(0, 0, 0, 0.1);
+  --accent: #6366f1;
+  --accent-secondary: #a855f7;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Dark mode */
+.dark {
+  --background: #0a0a0a;
+  --background-secondary: #1a1a2e;
+  --foreground: #ededed;
+  --foreground-secondary: #a1a1aa;
+  --card-bg: rgba(30, 30, 30, 0.8);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --navbar-bg: rgba(0, 0, 0, 0.3);
+  --navbar-border: rgba(255, 255, 255, 0.1);
+  --accent: #818cf8;
+  --accent-secondary: #c084fc;
 }
 
+/* ===== BASE STYLES ===== */
 body {
   color: var(--foreground);
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===== BUTTON GRADIENT BORDER ===== */
+.btn-gradient-border {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.btn-gradient-border:hover::before {
+  opacity: 1;
+}
+
+/* ===== GRADIENT CIRCLES ===== */
+.gradient-circle {
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+  top: -200px;
+  right: -200px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dark .gradient-circle {
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+}
+
+.gradient-circle-bottom {
+  position: fixed;
+  width: 800px;
+  height: 800px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, transparent 70%);
+  bottom: -300px;
+  left: -300px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dark .gradient-circle-bottom {
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, transparent 70%);
+}
+
+/* ===== GSAP ANIMATIONS ===== */
+.gsap-fade-in {
+  will-change: opacity, transform;
+}
+
+/* ===== SMOOTH SCROLL ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== CUSTOM SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--accent), var(--accent-secondary));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #818cf8, #c084fc);
+}
+
+/* ===== THEME-AWARE TEXT COLORS ===== */
+.text-theme {
+  color: var(--foreground);
+}
+
+.text-theme-secondary {
+  color: var(--foreground-secondary);
+}
+
+.bg-theme {
+  background-color: var(--background);
+}
+
+.bg-theme-secondary {
+  background-color: var(--background-secondary);
+}
+
+.bg-card {
+  background-color: var(--card-bg);
+  border-color: var(--card-border);
 }

@@ -1,0 +1,139 @@
+{
+	"name": "Ambaika",
+	"headerTaglineOne": "Hello,",
+	"headerTaglineTwo": "I'm Ambaika Sharma",
+	"headerTaglineThree": "Frontend Developer",
+	"headerTaglineFour": "based in Pune, India.",
+	"showBlog": false,
+	"darkMode": true,
+	"socials": [
+		{
+			"id": "1",
+			"title": "Github",
+			"link": "https://github.com/Ambalika252252/"
+		},
+		{
+			"id": "2",
+			"title": "LinkedIn",
+			"link": "https://www.linkedin.com/in/ambalika-sharma/"
+		},
+		{"id": "3", "title": "Email", "link": "mailto:ambalika2512@gmail.com"}
+	],
+	"projects": [
+		{
+			"id": "1",
+			"title": "Product Configurator",
+			"description": "Simple web app using Three.js to configure a 3D chair model",
+			"imageSrc": "/images/product-config.png",
+			"url": "https://product-configurator-one.vercel.app/"
+		},
+		{
+			"id": "2",
+			"title": "T-Shirt Configurator",
+			"description": "Simple web app that uses Fabric Js and Three.js to customize a Tshirt model",
+			"imageSrc": "/images/tshirt-config.png",
+			"url": "https://t-shirt-config.vercel.app/"
+		},
+		{
+			"id": "4",
+			"title": "LoShe",
+			"description": "A food delivery mobile app built with React Native, featuring real-time order tracking, secure payments, and exclusive deals for local restaurants",
+			"imageSrc": "/LoShe.png",
+			"url": "https://play.google.com/store/apps/details?id=com.loshe.app&hl=en"
+		}
+	],
+	"services": [
+		{
+			"id": "1",
+			"title": "Art Direction",
+			"description": "We help with the creation and development of online advertising ideas, with particular focus on their visual appearance."
+		},
+		{
+			"id": "2",
+			"title": "Branding",
+			"description": "We design key brand elements such as the logo, color scheme, typography, and other design components that makes your brand stand out from competitors."
+		},
+		{
+			"id": "3",
+			"title": "Web Design",
+			"description": "We build and optimize your online presence.  Website is the digital entry point into your business and a powerful revenue channel."
+		},
+		{
+			"id": "4",
+			"title": "3D Design",
+			"description": "We combine creative design and technical skills to build striking 3D visualisations that bring your project to life."
+		}
+	],
+	"aboutParaLine1": "I am a passionate Frontend Developer with 3+ years of experience building responsive, scalable web and mobile applications. I specialize in JavaScript, TypeScript, React.js, Vue.js, and React Native, with expertise in UI/UX implementation, RESTful API integration, and state management using Redux, Vuex, and Zustand.",
+	"aboutParaLine2": "Professionally, I've delivered high-impact projects across logistics, finance, and enterprise platforms. At Shipdget Logistics, I developed real-time tracking dashboards using Vue 3, improving efficiency by 25%. I've also built React Native apps with Redux Toolkit, reducing load times by 30% through optimization.",
+	"aboutParaLine3": "I follow agile development practices and prioritize test-driven development with Jest and Cypress. With strong communication and problem-solving skills, I'm driven by a constant desire to learn, innovate, and contribute to building meaningful, user-focused digital solutions.",
+	"resume": {
+		"tagline": "👋  I'm a Results-driven Frontend Developer with 3+ years of experience.",
+		"description": "Passionate Frontend Developer specializing in React, Vue.js, and React Native. I create high-quality web and mobile applications with focus on performance optimization, clean architecture, and seamless user experiences.",
+		"experiences": [
+			{
+				"id": "1",
+				"dates": "July 2024 - Current",
+				"type": "Full Time",
+				"position": "Software Engineer",
+				"company": "Shipdeight Logistics Technology, Mumbai",
+				"bullets": [
+					"Developed scalable logistics dashboards using Vue 3 and Vuex",
+					"Built dynamic admin panels with responsive UI design",
+					"Integrated RESTful APIs for real-time data processing",
+					"Achieved 25% efficiency enhancement through optimization",
+					"Communicated project progress and technical solutions to stakeholders"
+				]
+			},
+			{
+				"id": "2",
+				"dates": "Nov 2023 - Feb 2024",
+				"type": "Full Time",
+				"position": "Mobile App Developer",
+				"company": "Golden Legand Leasing and Finance Pvt Ltd, Mumbai",
+				"bullets": [
+					"Developed React Native applications using Redux Toolkit",
+					"Implemented unit testing and debugging practices",
+					"Improved performance and reliability through optimization",
+					"Reduced page load time by 30% using code-splitting and component optimization"
+				]
+			},
+			{
+				"id": "3",
+				"dates": "July 2021 - Oct 2023",
+				"type": "Full Time",
+				"position": "Software Development Engineer (SDE)",
+				"company": "40Bears Techcorp, Pune",
+				"bullets": [
+					"Created web and mobile applications using React, Vue 3, Quasar, and React Native",
+					"Integrated APIs using Aspida and i18n for multilingual support",
+					"Enhanced performance through Jest and Cypress testing",
+					"Delivered platforms: Manaable, uSync, GooSh, LoShe with clean, maintainable code"
+				]
+			},
+			{
+				"id": "4",
+				"dates": "Jul 2021 - Dec 2021",
+				"type": "Internship",
+				"position": "Software Engineering Intern",
+				"company": "Pylons Technology, Durg",
+				"bullets": [
+					"Built a video streaming application using React Native",
+					"Created reusable UI components with camera filters",
+					"Gained hands-on experience in mobile development"
+				]
+			}
+		],
+		"education": {
+			"universityName": "CSIT, Durg",
+			"universityDate": "2018-2022",
+			"universityPara": "Bachelor of Engineering in Computer Science - CPI: 8.5/10"
+		},
+		"languages": ["JavaScript", "TypeScript", "HTML5", "CSS3", "SCSS", "Java", "C#", "C++"],
+		"frameworks": ["React.js", "React Native", "Vue.js", "Vue 3", "Next.js", "Node.js", "Express.js"],
+		"databases": ["SQL", "MySQL", "MongoDB"],
+		"testing": ["Jest", "Cypress", "Unit Testing", "Integration Testing"],
+		"tools": ["Git", "GitHub", "Bitbucket", "Jira", "Confluence", "Postman", "SwaggerHub", "Tableau", "ODS"],
+		"others": ["Figma", "AdobeXD", "AWS", "Tailwind CSS", "Redux", "Vuex", "Zustand"]
+	}
+}
